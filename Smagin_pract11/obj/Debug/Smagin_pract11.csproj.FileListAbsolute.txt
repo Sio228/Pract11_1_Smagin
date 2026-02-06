@@ -1,0 +1,10 @@
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\bin\Debug\Smagin_pract11.exe.config
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\bin\Debug\Smagin_pract11.exe
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\bin\Debug\Smagin_pract11.pdb
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.csproj.AssemblyReference.cache
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.Form1.resources
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.Properties.Resources.resources
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.csproj.GenerateResource.cache
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.csproj.CoreCompileInputs.cache
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.exe
+C:\Смагин Пр22\Smagin_pract11\Smagin_pract11\obj\Debug\Smagin_pract11.pdb
