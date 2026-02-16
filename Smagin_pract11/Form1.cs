@@ -35,7 +35,7 @@ namespace Smagin_pract11
             stud.ves = (double)numericUpDown2.Value;
             stud.edaced = (double)numericUpDown3.Value;
             stud.SetEat(stud.edaced);
-            MessageBox.Show(string.Format($"Студент:{0} \nрост: {1} см \nвес: {2}кг", stud.name,stud.rost,stud.GetEat()));
+            MessageBox.Show(string.Format($"Студент:{stud.name} \nрост: {stud.rost} см \nвес: {stud.GetEat()}кг"));
 
         }
     }

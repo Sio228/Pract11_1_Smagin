@@ -119,9 +119,19 @@ namespace Smagin_pract11
             0,
             0,
             0});
+            this.numericUpDown1.Minimum = new decimal(new int[] {
+            120,
+            0,
+            0,
+            0});
             this.numericUpDown1.Name = "numericUpDown1";
             this.numericUpDown1.Size = new System.Drawing.Size(120, 26);
             this.numericUpDown1.TabIndex = 6;
+            this.numericUpDown1.Value = new decimal(new int[] {
+            120,
+            0,
+            0,
+            0});
             // 
             // numericUpDown2
             // 
@@ -138,9 +148,19 @@ namespace Smagin_pract11
             0,
             0,
             0});
+            this.numericUpDown2.Minimum = new decimal(new int[] {
+            40,
+            0,
+            0,
+            0});
             this.numericUpDown2.Name = "numericUpDown2";
             this.numericUpDown2.Size = new System.Drawing.Size(120, 26);
             this.numericUpDown2.TabIndex = 7;
+            this.numericUpDown2.Value = new decimal(new int[] {
+            40,
+            0,
+            0,
+            0});
             // 
             // numericUpDown3
             // 
